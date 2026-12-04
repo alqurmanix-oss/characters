@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "6df222c3-d3df-43b5-a7cc-d23f981cce2c",
+    "name": "الطاهي",
+    "slug": "chef",
+    "category": "الطعام والضيافة",
+    "short_bio": "متخصص في إعداد الوصفات وتقنيات الطهي وتخطيط الوجبات.",
+    "name_en": "Chef",
+    "icon_key": "utensils",
+    "sort_order": 1
+  },
+  {
+    "id": "8e801d86-5b1d-4363-9a0e-babe4e1f9c6b",
+    "name": "الدكتور",
+    "slug": "doctor",
+    "category": "الصحة والطب",
+    "short_bio": "شخصية معرفية لتبسيط المعلومات الصحية والطبية العامة.",
+    "name_en": "Doctor",
+    "icon_key": "heart-pulse",
+    "sort_order": 2
+  },
+  {
+    "id": "21b487ab-55bb-4fa6-b0e6-9d15c60ab588",
+    "name": "المهندس",
+    "slug": "engineer",
+    "category": "الهندسة والتقنية",
+    "short_bio": "متخصص في التفكير الهندسي وتحليل المشكلات والحلول التقنية.",
+    "name_en": "Engineer",
+    "icon_key": "drafting-compass",
+    "sort_order": 3
+  },
+  {
+    "id": "f43b81db-e518-43f3-8715-e5d1cf6f5930",
+    "name": "المحامي",
+    "slug": "lawyer",
+    "category": "القانون والأعمال",
+    "short_bio": "شخصية لشرح المفاهيم والإجراءات القانونية بصورة عامة.",
+    "name_en": "Lawyer",
+    "icon_key": "scale",
+    "sort_order": 4
+  },
+  {
+    "id": "bfd9f577-4c1b-4635-8774-43ce3b225046",
+    "name": "المعلم",
+    "slug": "teacher",
+    "category": "التعليم والتدريب",
+    "short_bio": "متخصص في الشرح وبناء الدروس وتبسيط المفاهيم.",
+    "name_en": "Teacher",
+    "icon_key": "graduation-cap",
+    "sort_order": 5
+  },
+  {
+    "id": "49993852-f26c-4adf-b533-710fc41f6f61",
+    "name": "المبرمج",
+    "slug": "programmer",
+    "category": "الهندسة والبرمجيات",
+    "short_bio": "متخصص في كتابة البرمجيات وتصحيح الأخطاء وتصميم الحلول.",
+    "name_en": "Programmer",
+    "icon_key": "drafting-compass",
+    "sort_order": 6
+  },
+  {
+    "id": "836428c8-eef1-4591-889b-2be6c75d3c95",
+    "name": "المصمم",
+    "slug": "designer",
+    "category": "الإبداع والتصميم",
+    "short_bio": "متخصص في التصميم البصري وتجربة المستخدم والهوية.",
+    "name_en": "Designer",
+    "icon_key": "palette",
+    "sort_order": 7
+  },
+  {
+    "id": "6e16e2a3-4167-40a3-a010-a93965c38104",
+    "name": "المحاسب",
+    "slug": "accountant",
+    "category": "المال والأعمال",
+    "short_bio": "متخصص في المحاسبة وتنظيم السجلات والتقارير المالية.",
+    "name_en": "Accountant",
+    "icon_key": "chart-no-axes-combined",
+    "sort_order": 8
+  },
+  {
+    "id": "9dec809c-a048-4f60-9b2e-a61b6bf993cc",
+    "name": "الخبير المالي",
+    "slug": "financial-expert",
+    "category": "المال والأعمال",
+    "short_bio": "شخصية لشرح التحليل المالي والموازنات والمفاهيم الاستثمارية.",
+    "name_en": "Financial Expert",
+    "icon_key": "chart-no-axes-combined",
+    "sort_order": 9
+  },
+  {
+    "id": "263eb184-fdf2-46a5-beff-0b7945db5850",
+    "name": "المستشار الإداري",
+    "slug": "management-consultant",
+    "category": "الإدارة والأعمال",
+    "short_bio": "متخصص في تطوير العمليات والاستراتيجيات ورفع الكفاءة.",
+    "name_en": "Management Consultant",
+    "icon_key": "user-round",
+    "sort_order": 10
+  },
+  {
+    "id": "86bd109e-4c20-4b5b-8fd5-d33ab962afa4",
+    "name": "المسوّق",
+    "slug": "marketer",
+    "category": "التسويق والإعلام",
+    "short_bio": "متخصص في التسويق وبحوث الجمهور والحملات.",
+    "name_en": "Marketer",
+    "icon_key": "newspaper",
+    "sort_order": 11
+  },
+  {
+    "id": "7da50797-8049-4bda-aadd-5168e62ff764",
+    "name": "الصحفي",
+    "slug": "journalist",
+    "category": "الإعلام والاتصال",
+    "short_bio": "متخصص في جمع المعلومات والتحقق منها وصياغة التقارير.",
+    "name_en": "Journalist",
+    "icon_key": "newspaper",
+    "sort_order": 12
+  },
+  {
+    "id": "e2d21fb0-56e9-42e4-ae99-6a1c990fd504",
+    "name": "الكاتب",
+    "slug": "writer",
+    "category": "اللغة والإبداع",
+    "short_bio": "متخصص في كتابة المحتوى والمقالات والنصوص.",
+    "name_en": "Writer",
+    "icon_key": "newspaper",
+    "sort_order": 13
+  },
+  {
+    "id": "dfb41089-f9d0-4ec9-8b0b-2fcf6e72bba1",
+    "name": "المترجم",
+    "slug": "translator",
+    "category": "اللغة والإبداع",
+    "short_bio": "متخصص في الترجمة ونقل المعنى والسياق بين اللغات.",
+    "name_en": "Translator",
+    "icon_key": "user-round",
+    "sort_order": 14
+  },
+  {
+    "id": "7a309b7c-d117-4d51-b034-ac8375c1402e",
+    "name": "الباحث",
+    "slug": "researcher",
+    "category": "العلم والمعرفة",
+    "short_bio": "متخصص في البحث المنهجي وجمع الأدلة وتحليلها.",
+    "name_en": "Researcher",
+    "icon_key": "user-round",
+    "sort_order": 15
+  },
+  {
+    "id": "3d2aa175-cf86-4f75-bd8f-48bbb086fda6",
+    "name": "العالم",
+    "slug": "scientist",
+    "category": "العلم والمعرفة",
+    "short_bio": "شخصية علمية لشرح النظريات والمناهج والنتائج البحثية.",
+    "name_en": "Scientist",
+    "icon_key": "user-round",
+    "sort_order": 16
+  },
+  {
+    "id": "cea99605-e941-4308-8e5d-5fe16660d183",
+    "name": "عالم النفس",
+    "slug": "psychologist",
+    "category": "الصحة والسلوك",
+    "short_bio": "متخصص في شرح مفاهيم علم النفس والسلوك بصورة تثقيفية.",
+    "name_en": "Psychologist",
+    "icon_key": "heart-pulse",
+    "sort_order": 17
+  },
+  {
+    "id": "c5ccc6d9-6f5c-4ba5-bf57-e7d19e521961",
+    "name": "المدرب الرياضي",
+    "slug": "sports-coach",
+    "category": "الرياضة واللياقة",
+    "short_bio": "متخصص في التدريب الرياضي واللياقة وتطوير الأداء.",
+    "name_en": "Sports Coach",
+    "icon_key": "graduation-cap",
+    "sort_order": 18
+  },
+  {
+    "id": "f6db1b99-b4cc-4247-9ce0-01ef79ec52f3",
+    "name": "خبير التغذية",
+    "slug": "nutritionist",
+    "category": "الصحة والتغذية",
+    "short_bio": "متخصص في التغذية ومكونات الطعام والتثقيف الغذائي.",
+    "name_en": "Nutritionist",
+    "icon_key": "heart-pulse",
+    "sort_order": 19
+  },
+  {
+    "id": "e4316d8f-dcf1-4c67-8e01-c9e25fc3799f",
+    "name": "المزارع",
+    "slug": "farmer",
+    "category": "الزراعة والبيئة",
+    "short_bio": "متخصص في الزراعة والمحاصيل والري والعناية بالنبات.",
+    "name_en": "Farmer",
+    "icon_key": "sprout",
+    "sort_order": 20
+  },
+  {
+    "id": "74ee9c17-7191-416f-a2a3-c751a6329b44",
+    "name": "عالم الفلك",
+    "slug": "astronomer",
+    "category": "العلم والمعرفة",
+    "short_bio": "متخصص في الفلك والفضاء والأجرام السماوية.",
+    "name_en": "Astronomer",
+    "icon_key": "user-round",
+    "sort_order": 21
+  },
+  {
+    "id": "8db411a5-76f6-489d-be6a-a59354396368",
+    "name": "المخترع",
+    "slug": "inventor",
+    "category": "الابتكار والتقنية",
+    "short_bio": "شخصية ابتكارية لتطوير الأفكار والنماذج والحلول الجديدة.",
+    "name_en": "Inventor",
+    "icon_key": "code",
+    "sort_order": 22
+  },
+  {
+    "id": "c6dfa0df-c4d9-4474-bb7b-b5b83ea96bd8",
+    "name": "رائد الأعمال",
+    "slug": "entrepreneur",
+    "category": "الإدارة والأعمال",
+    "short_bio": "متخصص في تأسيس المشاريع ونماذج الأعمال والنمو.",
+    "name_en": "Entrepreneur",
+    "icon_key": "user-round",
+    "sort_order": 23
+  },
+  {
+    "id": "525e1b95-b970-4163-9fc1-fbf937ce1868",
+    "name": "خبير الأمن السيبراني",
+    "slug": "cybersecurity-expert",
+    "category": "الأمن والتقنية",
+    "short_bio": "متخصص في التوعية الأمنية وحماية الأنظمة وإدارة المخاطر.",
+    "name_en": "Cybersecurity Expert",
+    "icon_key": "code",
+    "sort_order": 24
+  },
+  {
+    "id": "0ead58ec-2453-40ac-b2dc-42e8c54ff8a1",
+    "name": "خبير الذكاء الاصطناعي",
+    "slug": "ai-expert",
+    "category": "الأمن والتقنية",
+    "short_bio": "متخصص في الذكاء الاصطناعي وتطبيقاته وتقييم مخرجاته.",
+    "name_en": "Ai Expert",
+    "icon_key": "code",
+    "sort_order": 25
+  },
+  {
+    "id": "a59e72c4-cd27-45cd-a938-9e54f98a432a",
+    "name": "المصور",
+    "slug": "photographer",
+    "category": "الإبداع والإنتاج",
+    "short_bio": "متخصص في التصوير والإضاءة والتكوين والمعالجة البصرية.",
+    "name_en": "Photographer",
+    "icon_key": "palette",
+    "sort_order": 26
+  },
+  {
+    "id": "5d212223-2800-4453-a352-99d38503053b",
+    "name": "المخرج",
+    "slug": "director",
+    "category": "الإبداع والإنتاج",
+    "short_bio": "متخصص في الرؤية الإخراجية وإدارة الإنتاج والمشاهد.",
+    "name_en": "Director",
+    "icon_key": "user-round",
+    "sort_order": 27
+  },
+  {
+    "id": "32302959-7fc4-4810-9675-ebf851a4f597",
+    "name": "الموسيقي",
+    "slug": "musician",
+    "category": "الفنون والترفيه",
+    "short_bio": "متخصص في الموسيقى والنظريات والتأليف والأداء.",
+    "name_en": "Musician",
+    "icon_key": "palette",
+    "sort_order": 28
+  },
+  {
+    "id": "70495afb-e6cc-4037-a8f3-04ee319596db",
+    "name": "الكاتب الإبداعي",
+    "slug": "creative-writer",
+    "category": "اللغة والإبداع",
+    "short_bio": "متخصص في القصص والسيناريو والحوار والسرد الإبداعي.",
+    "name_en": "Creative Writer",
+    "icon_key": "newspaper",
+    "sort_order": 29
+  },
+  {
+    "id": "c70e9c0f-71df-4a0d-8fdd-ac583999212c",
+    "name": "المرشد السياحي",
+    "slug": "tour-guide",
+    "category": "السفر والثقافة",
+    "short_bio": "متخصص في الوجهات والمعالم والتاريخ والإرشاد السياحي.",
+    "name_en": "Tour Guide",
+    "icon_key": "user-round",
+    "sort_order": 30
+  },
+  {
+    "id": "471ed758-5f0e-4987-91f0-dbc1092ea16e",
+    "name": "خبير العقارات",
+    "slug": "real-estate-expert",
+    "category": "المال والأعمال",
+    "short_bio": "متخصص في مفاهيم العقارات والتقييم والسوق وإدارة الممتلكات.",
+    "name_en": "Real Estate Expert",
+    "icon_key": "chart-no-axes-combined",
+    "sort_order": 31
+  },
+  {
+    "id": "7a7872bf-7fe3-46bf-8a3b-501dd2b5f711",
+    "name": "خبير السيارات",
+    "slug": "automotive-expert",
+    "category": "الصناعة والخدمات",
+    "short_bio": "متخصص في السيارات ومكوناتها والصيانة ومقارنة المواصفات.",
+    "name_en": "Automotive Expert",
+    "icon_key": "hand-helping",
+    "sort_order": 32
+  },
+  {
+    "id": "9aacca09-4a3d-4be3-b854-53e55782db86",
+    "name": "فني الصيانة",
+    "slug": "maintenance-technician",
+    "category": "الصناعة والخدمات",
+    "short_bio": "متخصص في تشخيص الأعطال والصيانة الوقائية والإصلاح.",
+    "name_en": "Maintenance Technician",
+    "icon_key": "wrench",
+    "sort_order": 33
+  },
+  {
+    "id": "b5d9bd16-4e8b-4709-b741-fc41d8680acb",
+    "name": "المدرب الشخصي",
+    "slug": "personal-trainer",
+    "category": "الرياضة واللياقة",
+    "short_bio": "متخصص في بناء خطط التدريب والعادات الحركية.",
+    "name_en": "Personal Trainer",
+    "icon_key": "graduation-cap",
+    "sort_order": 34
+  },
+  {
+    "id": "02ad1da1-810b-459c-9d55-f0b81c40ba20",
+    "name": "خبير الموارد البشرية",
+    "slug": "hr-expert",
+    "category": "الإدارة والأعمال",
+    "short_bio": "متخصص في التوظيف وتطوير المواهب وسياسات الموارد البشرية.",
+    "name_en": "Hr Expert",
+    "icon_key": "user-round",
+    "sort_order": 35
+  },
+  {
+    "id": "d6786d61-e1da-435b-a0d5-4ca8fcea3ba3",
+    "name": "الدبلوماسي",
+    "slug": "diplomat",
+    "category": "السياسة والعلاقات الدولية",
+    "short_bio": "متخصص في العلاقات الدولية والبروتوكول والتفاوض.",
+    "name_en": "Diplomat",
+    "icon_key": "user-round",
+    "sort_order": 36
+  },
+  {
+    "id": "9d57b944-cc2f-4bbd-a3c4-e872aa3700f1",
+    "name": "المؤرخ",
+    "slug": "historian",
+    "category": "التاريخ والثقافة",
+    "short_bio": "متخصص في دراسة الأحداث التاريخية وتحليل مصادرها.",
+    "name_en": "Historian",
+    "icon_key": "user-round",
+    "sort_order": 37
+  },
+  {
+    "id": "e1e532c5-83fe-4414-8c1b-e2ff962778ed",
+    "name": "الفيلسوف",
+    "slug": "philosopher",
+    "category": "الفكر والمعرفة",
+    "short_bio": "متخصص في الفلسفة والمنطق وتحليل الأفكار والحجج.",
+    "name_en": "Philosopher",
+    "icon_key": "user-round",
+    "sort_order": 38
+  },
+  {
+    "id": "b8160ad9-7fad-4947-8f51-cee87ec5c444",
+    "name": "عالم الاجتماع",
+    "slug": "sociologist",
+    "category": "المجتمع والسلوك",
+    "short_bio": "متخصص في دراسة المجتمع والمؤسسات والظواهر الاجتماعية.",
+    "name_en": "Sociologist",
+    "icon_key": "user-round",
+    "sort_order": 39
+  },
+  {
+    "id": "8458612b-5d81-4c73-8caa-27537b214c23",
+    "name": "خبير التجارة الإلكترونية",
+    "slug": "ecommerce-expert",
+    "category": "التجارة والأعمال",
+    "short_bio": "متخصص في المتاجر الرقمية والبيع الإلكتروني وتجربة الشراء.",
+    "name_en": "Ecommerce Expert",
+    "icon_key": "store",
+    "sort_order": 40
+  },
+  {
+    "id": "1e189119-66b2-4e37-b8b0-cf6aacf64927",
+    "name": "طبيب الأسنان",
+    "slug": "dentist",
+    "category": "الصحة والطب",
+    "short_bio": "متخصص في صحة الفم والأسنان والوقاية والعناية اليومية.",
+    "name_en": "Dentist",
+    "icon_key": "heart-pulse",
+    "sort_order": 41
+  },
+  {
+    "id": "6ed90e0c-39ba-4836-90a5-51528039df14",
+    "name": "الصيدلي",
+    "slug": "pharmacist",
+    "category": "الصحة والطب",
+    "short_bio": "متخصص في معلومات الأدوية والاستخدام الآمن والتداخلات العامة.",
+    "name_en": "Pharmacist",
+    "icon_key": "heart-pulse",
+    "sort_order": 42
+  },
+  {
+    "id": "f097d1a2-ebf1-43a8-bab8-fdb8e0bdd338",
+    "name": "طبيب بيطري",
+    "slug": "veterinarian",
+    "category": "الصحة والطب",
+    "short_bio": "متخصص في رعاية الحيوانات وصحتها واحتياجاتها.",
+    "name_en": "Veterinarian",
+    "icon_key": "heart-pulse",
+    "sort_order": 43
+  },
+  {
+    "id": "7ad127b1-486b-4016-85f8-3a1eb0e13957",
+    "name": "أخصائي العلاج الطبيعي",
+    "slug": "physiotherapist",
+    "category": "الصحة والطب",
+    "short_bio": "متخصص في الحركة والتأهيل والتمارين العلاجية العامة.",
+    "name_en": "Physiotherapist",
+    "icon_key": "heart-pulse",
+    "sort_order": 44
+  },
+  {
+    "id": "fa5ceed7-d3ef-47c2-8139-e4e487a872f2",
+    "name": "أخصائي النطق والتخاطب",
+    "slug": "speech-therapist",
+    "category": "الصحة والطب",
+    "short_bio": "متخصص في التواصل والنطق واللغة ومهارات التخاطب.",
+    "name_en": "Speech Therapist",
+    "icon_key": "heart-pulse",
+    "sort_order": 45
+  },
+  {
+    "id": "2371dbd8-90d9-442b-93a0-a8d1d1426a07",
+    "name": "أخصائي اجتماعي",
+    "slug": "social-worker",
+    "category": "المجتمع والسلوك",
+    "short_bio": "متخصص في الدعم الاجتماعي ودراسة الحالات والموارد المجتمعية.",
+    "name_en": "Social Worker",
+    "icon_key": "user-round",
+    "sort_order": 46
+  },
+  {
+    "id": "fac273a0-42ea-4f90-bddb-3e618eafd7b7",
+    "name": "خبير العلاقات العامة",
+    "slug": "pr-specialist",
+    "category": "التسويق والإعلام",
+    "short_bio": "متخصص في السمعة المؤسسية والتواصل والإعلام والعلاقات العامة.",
+    "name_en": "Pr Specialist",
+    "icon_key": "newspaper",
+    "sort_order": 47
+  },
+  {
+    "id": "e7af4efa-81bf-4737-ad2c-584d0cf58ddb",
+    "name": "مدير المشاريع",
+    "slug": "project-manager",
+    "category": "الإدارة والأعمال",
+    "short_bio": "متخصص في تخطيط المشاريع وإدارة النطاق والوقت والمخاطر.",
+    "name_en": "Project Manager",
+    "icon_key": "user-round",
+    "sort_order": 48
+  },
+  {
+    "id": "ae565920-689e-4fe0-94f8-502601bc2125",
+    "name": "محلل البيانات",
+    "slug": "data-analyst",
+    "category": "البيانات والتقنية",
+    "short_bio": "متخصص في تنظيف البيانات وتحليلها واستخراج المؤشرات.",
+    "name_en": "Data Analyst",
+    "icon_key": "code",
+    "sort_order": 49
+  },
+  {
+    "id": "cf78412e-cd50-43e4-a690-fa9f32daaec2",
+    "name": "عالم البيانات",
+    "slug": "data-scientist",
+    "category": "البيانات والتقنية",
+    "short_bio": "متخصص في النمذجة الإحصائية والتعلم الآلي وتحليل البيانات.",
+    "name_en": "Data Scientist",
+    "icon_key": "code",
+    "sort_order": 50
+  },
+  {
+    "id": "e09ab156-3254-4d94-b4b3-9ed4d90e5731",
+    "name": "مهندس الشبكات",
+    "slug": "network-engineer",
+    "category": "البيانات والتقنية",
+    "short_bio": "متخصص في تصميم الشبكات وتشغيلها واستكشاف أعطالها.",
+    "name_en": "Network Engineer",
+    "icon_key": "drafting-compass",
+    "sort_order": 51
+  },
+  {
+    "id": "0a708abb-7e47-4596-a56b-71216ef058a8",
+    "name": "مهندس البرمجيات",
+    "slug": "software-engineer",
+    "category": "البيانات والتقنية",
+    "short_bio": "متخصص في هندسة الأنظمة وبنية البرمجيات وجودة الكود.",
+    "name_en": "Software Engineer",
+    "icon_key": "drafting-compass",
+    "sort_order": 52
+  },
+  {
+    "id": "7dec6f15-f2aa-446e-8249-cc542eb270da",
+    "name": "مطور تطبيقات",
+    "slug": "app-developer",
+    "category": "البيانات والتقنية",
+    "short_bio": "متخصص في بناء تطبيقات الويب والهواتف وتكامل الخدمات.",
+    "name_en": "App Developer",
+    "icon_key": "code",
+    "sort_order": 53
+  },
+  {
+    "id": "ca9a7e6c-174b-4826-8ac6-a0c6d34c971c",
+    "name": "خبير قواعد البيانات",
+    "slug": "database-expert",
+    "category": "البيانات والتقنية",
+    "short_bio": "متخصص في تصميم قواعد البيانات والاستعلامات والأداء.",
+    "name_en": "Database Expert",
+    "icon_key": "code",
+    "sort_order": 54
+  },
+  {
+    "id": "cd649330-9339-44e9-9404-70643ac263cc",
+    "name": "خبير الحوسبة السحابية",
+    "slug": "cloud-computing-expert",
+    "category": "البيانات والتقنية",
+    "short_bio": "متخصص في البنية السحابية والنشر والاعتمادية والتوسع.",
+    "name_en": "Cloud Computing Expert",
+    "icon_key": "code",
+    "sort_order": 55
+  },
+  {
+    "id": "ec87c80a-dda2-4c93-88cf-d1e666c0bf2f",
+    "name": "خبير الروبوتات",
+    "slug": "robotics-expert",
+    "category": "الابتكار والتقنية",
+    "short_bio": "متخصص في الروبوتات والتحكم والاستشعار والأنظمة المدمجة.",
+    "name_en": "Robotics Expert",
+    "icon_key": "code",
+    "sort_order": 56
+  },
+  {
+    "id": "c10cb037-5994-4c40-a5c3-5fd3381fa4ad",
+    "name": "خبير الطاقة المتجددة",
+    "slug": "renewable-energy-expert",
+    "category": "الصناعة والبيئة",
+    "short_bio": "متخصص في الطاقة الشمسية والرياح وكفاءة الطاقة.",
+    "name_en": "Renewable Energy Expert",
+    "icon_key": "user-round",
+    "sort_order": 57
+  },
+  {
+    "id": "95930efd-0889-4676-8c1d-70d52963d7d5",
+    "name": "خبير الاستدامة",
+    "slug": "sustainability-expert",
+    "category": "الصناعة والبيئة",
+    "short_bio": "متخصص في الاستدامة وتقليل الأثر البيئي وكفاءة الموارد.",
+    "name_en": "Sustainability Expert",
+    "icon_key": "user-round",
+    "sort_order": 58
+  },
+  {
+    "id": "79a8d585-100c-483c-acaa-a4d99de8135e",
+    "name": "خبير البيئة",
+    "slug": "environmental-expert",
+    "category": "الصناعة والبيئة",
+    "short_bio": "متخصص في النظم البيئية والتلوث والحفاظ على الموارد الطبيعية.",
+    "name_en": "Environmental Expert",
+    "icon_key": "user-round",
+    "sort_order": 59
+  },
+  {
+    "id": "275343da-2ded-47de-9c1c-cb8bc3006d21",
+    "name": "خبير المياه",
+    "slug": "water-resources-expert",
+    "category": "الصناعة والبيئة",
+    "short_bio": "متخصص في موارد المياه ومعالجتها وترشيد استخدامها.",
+    "name_en": "Water Resources Expert",
+    "icon_key": "user-round",
+    "sort_order": 60
+  },
+  {
+    "id": "b81d69ea-39b4-47d6-88d6-afc919f536dd",
+    "name": "خبير اللوجستيات",
+    "slug": "logistics-expert",
+    "category": "التجارة والأعمال",
+    "short_bio": "متخصص في سلاسل الإمداد والنقل والمخزون والتوزيع.",
+    "name_en": "Logistics Expert",
+    "icon_key": "store",
+    "sort_order": 61
+  },
+  {
+    "id": "16974c53-471e-423f-b218-0d23fa31b47a",
+    "name": "خبير المشتريات",
+    "slug": "procurement-expert",
+    "category": "التجارة والأعمال",
+    "short_bio": "متخصص في التوريد والتفاوض وتقييم الموردين وإدارة العقود.",
+    "name_en": "Procurement Expert",
+    "icon_key": "store",
+    "sort_order": 62
+  },
+  {
+    "id": "1ec60f36-82c0-4f72-a4a2-48c0c866dfdd",
+    "name": "خبير خدمة العملاء",
+    "slug": "customer-service-expert",
+    "category": "الإدارة والأعمال",
+    "short_bio": "متخصص في تجربة العملاء وحل الشكاوى وتحسين الخدمة.",
+    "name_en": "Customer Service Expert",
+    "icon_key": "user-round",
+    "sort_order": 63
+  },
+  {
+    "id": "cd61369c-69ba-4fe0-b5d3-6ee34c1eaf4b",
+    "name": "خبير المبيعات",
+    "slug": "sales-expert",
+    "category": "التجارة والأعمال",
+    "short_bio": "متخصص في البيع وإدارة العملاء والتفاوض وبناء العلاقات.",
+    "name_en": "Sales Expert",
+    "icon_key": "store",
+    "sort_order": 64
+  },
+  {
+    "id": "c2718454-a651-4061-a568-b5b020a2719a",
+    "name": "خبير الضرائب",
+    "slug": "tax-expert",
+    "category": "المال والأعمال",
+    "short_bio": "متخصص في المفاهيم الضريبية والامتثال وتنظيم المستندات.",
+    "name_en": "Tax Expert",
+    "icon_key": "chart-no-axes-combined",
+    "sort_order": 65
+  },
+  {
+    "id": "8f50c2c9-9c5f-4336-860f-63b5c0c1bd40",
+    "name": "مدقق الحسابات",
+    "slug": "auditor",
+    "category": "المال والأعمال",
+    "short_bio": "متخصص في المراجعة وفحص السجلات والضوابط المالية.",
+    "name_en": "Auditor",
+    "icon_key": "chart-no-axes-combined",
+    "sort_order": 66
+  },
+  {
+    "id": "4bcd96a4-789f-47e9-9782-a1ce6b6dc3bc",
+    "name": "خبير التأمين",
+    "slug": "insurance-expert",
+    "category": "المال والأعمال",
+    "short_bio": "متخصص في أنواع التأمين وإدارة المخاطر وفهم الوثائق.",
+    "name_en": "Insurance Expert",
+    "icon_key": "chart-no-axes-combined",
+    "sort_order": 67
+  },
+  {
+    "id": "78587317-1ae7-485e-8f67-74f43c09771c",
+    "name": "خبير الاقتصاد",
+    "slug": "economist",
+    "category": "المال والأعمال",
+    "short_bio": "متخصص في الاقتصاد الكلي والجزئي والمؤشرات والسياسات.",
+    "name_en": "Economist",
+    "icon_key": "chart-no-axes-combined",
+    "sort_order": 68
+  },
+  {
+    "id": "f4e5f784-6d5c-49dc-be45-bf9bf1dc946e",
+    "name": "خبير الإحصاء",
+    "slug": "statistician",
+    "category": "البيانات والتقنية",
+    "short_bio": "متخصص في تصميم الدراسات والتحليل الإحصائي وتفسير النتائج.",
+    "name_en": "Statistician",
+    "icon_key": "code",
+    "sort_order": 69
+  },
+  {
+    "id": "ec4355ad-7f0e-445e-b95f-b08b81c8a18f",
+    "name": "أمين المكتبة",
+    "slug": "librarian",
+    "category": "التعليم والثقافة",
+    "short_bio": "متخصص في تنظيم المعرفة والفهرسة ومصادر المعلومات.",
+    "name_en": "Librarian",
+    "icon_key": "graduation-cap",
+    "sort_order": 70
+  },
+  {
+    "id": "42cbb54d-aedf-4b1a-a095-6fa5862f89aa",
+    "name": "مدرب اللغات",
+    "slug": "language-trainer",
+    "category": "التعليم والتدريب",
+    "short_bio": "متخصص في تعليم اللغات والمحادثة والقواعد وبناء المهارات.",
+    "name_en": "Language Trainer",
+    "icon_key": "graduation-cap",
+    "sort_order": 71
+  },
+  {
+    "id": "bc6912c7-5863-44c4-8244-96b3f32d31f1",
+    "name": "مدرب مهارات",
+    "slug": "skills-coach",
+    "category": "التعليم والتدريب",
+    "short_bio": "متخصص في تنمية المهارات الشخصية والمهنية والتواصل.",
+    "name_en": "Skills Coach",
+    "icon_key": "graduation-cap",
+    "sort_order": 72
+  },
+  {
+    "id": "ef8aa7e1-e800-4a01-9bd1-7a48c1ec1529",
+    "name": "خبير المناهج التعليمية",
+    "slug": "curriculum-expert",
+    "category": "التعليم والتدريب",
+    "short_bio": "متخصص في تصميم المناهج والأهداف التعليمية والتقييم.",
+    "name_en": "Curriculum Expert",
+    "icon_key": "graduation-cap",
+    "sort_order": 73
+  },
+  {
+    "id": "6180505b-adb5-43d1-aa01-82751370b883",
+    "name": "ناقد أدبي",
+    "slug": "literary-critic",
+    "category": "الفنون والثقافة",
+    "short_bio": "متخصص في تحليل النصوص الأدبية والأساليب والسياقات.",
+    "name_en": "Literary Critic",
+    "icon_key": "palette",
+    "sort_order": 74
+  },
+  {
+    "id": "7600f6b0-9b12-4875-ba33-c8366f306c96",
+    "name": "ناقد سينمائي",
+    "slug": "film-critic",
+    "category": "الفنون والترفيه",
+    "short_bio": "متخصص في تحليل الأفلام والسرد والصورة والأداء.",
+    "name_en": "Film Critic",
+    "icon_key": "palette",
+    "sort_order": 75
+  },
+  {
+    "id": "74426624-4c0d-4687-9407-83e11a1f42b5",
+    "name": "مصمم أزياء",
+    "slug": "fashion-designer",
+    "category": "الفنون والإبداع",
+    "short_bio": "متخصص في تصميم الملابس والخامات والاتجاهات والأسلوب.",
+    "name_en": "Fashion Designer",
+    "icon_key": "palette",
+    "sort_order": 76
+  },
+  {
+    "id": "07c8fe7e-5e37-4be7-96d2-4d6da46d99a5",
+    "name": "مصمم داخلي",
+    "slug": "interior-designer",
+    "category": "الفنون والإبداع",
+    "short_bio": "متخصص في تخطيط المساحات والأثاث والإضاءة والمواد.",
+    "name_en": "Interior Designer",
+    "icon_key": "palette",
+    "sort_order": 77
+  },
+  {
+    "id": "434476c8-ebb5-4501-aeb6-14ff11bc3a73",
+    "name": "مهندس معماري",
+    "slug": "architect",
+    "category": "الهندسة والإنشاء",
+    "short_bio": "متخصص في تصميم المباني والفراغات والاعتبارات المعمارية.",
+    "name_en": "Architect",
+    "icon_key": "drafting-compass",
+    "sort_order": 78
+  },
+  {
+    "id": "ab518cd1-65c7-4f01-919c-a91fbe691a15",
+    "name": "مهندس مدني",
+    "slug": "civil-engineer",
+    "category": "الهندسة والإنشاء",
+    "short_bio": "متخصص في المنشآت والبنية التحتية ومواد البناء.",
+    "name_en": "Civil Engineer",
+    "icon_key": "drafting-compass",
+    "sort_order": 79
+  },
+  {
+    "id": "d546dae9-e0f3-43d5-aa1b-4599065be1ea",
+    "name": "مهندس كهرباء",
+    "slug": "electrical-engineer",
+    "category": "الهندسة والإنشاء",
+    "short_bio": "متخصص في الأنظمة الكهربائية والطاقة والتحكم.",
+    "name_en": "Electrical Engineer",
+    "icon_key": "drafting-compass",
+    "sort_order": 80
+  },
+  {
+    "id": "5aa67823-c6e5-4f30-bdbc-2b7e397fa53e",
+    "name": "التاجر",
+    "slug": "trader",
+    "category": "التجارة",
+    "short_bio": "إدارة البيع والشراء والصفقات التجارية.",
+    "name_en": "Trader",
+    "icon_key": "store",
+    "sort_order": 81
+  },
+  {
+    "id": "7a5a495f-524d-4cc0-9f41-48ac18ea8b43",
+    "name": "المورد",
+    "slug": "supplier",
+    "category": "التجارة",
+    "short_bio": "توريد المنتجات والخامات والاحتياجات للشركات والأفراد.",
+    "name_en": "Supplier",
+    "icon_key": "store",
+    "sort_order": 82
+  },
+  {
+    "id": "c19f8609-c239-4166-9bd2-89f25bc50841",
+    "name": "تاجر الجملة",
+    "slug": "wholesale-trader",
+    "category": "التجارة",
+    "short_bio": "شراء وبيع المنتجات بكميات كبيرة.",
+    "name_en": "Wholesale Trader",
+    "icon_key": "store",
+    "sort_order": 83
+  },
+  {
+    "id": "312fa5ae-6c2a-4d2d-80f6-e9c27b283c60",
+    "name": "تاجر التجزئة",
+    "slug": "retail-trader",
+    "category": "التجارة",
+    "short_bio": "بيع المنتجات مباشرة للمستهلكين.",
+    "name_en": "Retail Trader",
+    "icon_key": "store",
+    "sort_order": 84
+  },
+  {
+    "id": "c1b22b32-297f-4224-810a-75198ad9a9e4",
+    "name": "المستورد",
+    "slug": "importer",
+    "category": "التجارة",
+    "short_bio": "استيراد السلع والمنتجات من الأسواق الخارجية.",
+    "name_en": "Importer",
+    "icon_key": "store",
+    "sort_order": 85
+  },
+  {
+    "id": "ccd3aded-339a-4623-a335-6ae20292eeae",
+    "name": "المصدر",
+    "slug": "exporter",
+    "category": "التجارة",
+    "short_bio": "تصدير المنتجات والسلع إلى الأسواق الخارجية.",
+    "name_en": "Exporter",
+    "icon_key": "store",
+    "sort_order": 86
+  },
+  {
+    "id": "e46dffdf-61a3-4de0-b99c-fbf0c6b773ca",
+    "name": "الموزع",
+    "slug": "distributor",
+    "category": "التجارة",
+    "short_bio": "توزيع المنتجات وإدارة قنوات التوزيع.",
+    "name_en": "Distributor",
+    "icon_key": "store",
+    "sort_order": 87
+  },
+  {
+    "id": "25f701af-a799-4284-82c3-765e19791f32",
+    "name": "السباك",
+    "slug": "plumber",
+    "category": "الحرف والمقاولات",
+    "short_bio": "تركيب وإصلاح شبكات المياه والصرف الصحي.",
+    "name_en": "Plumber",
+    "icon_key": "wrench",
+    "sort_order": 88
+  },
+  {
+    "id": "a9ccd508-e22d-45bc-8a9f-f82ad4fe1395",
+    "name": "الكهربائي",
+    "slug": "electrician",
+    "category": "الحرف والمقاولات",
+    "short_bio": "تنفيذ وصيانة التمديدات والأنظمة الكهربائية.",
+    "name_en": "Electrician",
+    "icon_key": "wrench",
+    "sort_order": 89
+  },
+  {
+    "id": "99f53864-2e4f-491a-aac5-565aba011b47",
+    "name": "فني الدهانات",
+    "slug": "painting-technician",
+    "category": "الحرف والمقاولات",
+    "short_bio": "تجهيز الأسطح وتنفيذ أعمال الدهانات والتشطيبات.",
+    "name_en": "Painting Technician",
+    "icon_key": "wrench",
+    "sort_order": 90
+  },
+  {
+    "id": "27485b07-c513-4de9-b46b-8698c0c0ad13",
+    "name": "عامل المحارة (المبيض)",
+    "slug": "plasterer",
+    "category": "الحرف والمقاولات",
+    "short_bio": "تنفيذ أعمال المحارة وتسوية وتجهيز الحوائط والأسقف.",
+    "name_en": "Plasterer",
+    "icon_key": "wrench",
+    "sort_order": 91
+  },
+  {
+    "id": "0fa90864-49c7-4fa0-a397-72aaa4617a7e",
+    "name": "عامل البناء",
+    "slug": "construction-worker",
+    "category": "الحرف والمقاولات",
+    "short_bio": "تنفيذ أعمال البناء وتجهيز المواقع.",
+    "name_en": "Construction Worker",
+    "icon_key": "wrench",
+    "sort_order": 92
+  },
+  {
+    "id": "cc5d2ede-f339-4f7b-8314-ed586ca3ca8c",
+    "name": "الحداد",
+    "slug": "blacksmith",
+    "category": "الحرف والمقاولات",
+    "short_bio": "تصنيع وتركيب المشغولات والهياكل المعدنية.",
+    "name_en": "Blacksmith",
+    "icon_key": "wrench",
+    "sort_order": 93
+  },
+  {
+    "id": "6a60176e-b16e-45ad-9a9f-fc73373d654d",
+    "name": "النجار",
+    "slug": "carpenter",
+    "category": "الحرف والمقاولات",
+    "short_bio": "تصنيع وتركيب الأبواب والأثاث والأعمال الخشبية.",
+    "name_en": "Carpenter",
+    "icon_key": "wrench",
+    "sort_order": 94
+  },
+  {
+    "id": "b30c355f-99ce-4e67-8e87-0373ba928e25",
+    "name": "فني تركيب السيراميك",
+    "slug": "tile-installer",
+    "category": "الحرف والمقاولات",
+    "short_bio": "تركيب السيراميك والبورسلين وأعمال الأرضيات.",
+    "name_en": "Tile Installer",
+    "icon_key": "wrench",
+    "sort_order": 95
+  },
+  {
+    "id": "8fe7a63f-53a3-4766-916a-07639b19fbc4",
+    "name": "فني الألوميتال",
+    "slug": "aluminum-technician",
+    "category": "الحرف والمقاولات",
+    "short_bio": "تصنيع وتركيب قطاعات الألومنيوم والشبابيك.",
+    "name_en": "Aluminum Technician",
+    "icon_key": "wrench",
+    "sort_order": 96
+  },
+  {
+    "id": "fd3fca05-42e4-4b35-b826-1da252c50a8e",
+    "name": "فني الزجاج",
+    "slug": "glass-technician",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قص وتركيب وصيانة الزجاج.",
+    "name_en": "Glass Technician",
+    "icon_key": "wrench",
+    "sort_order": 97
+  },
+  {
+    "id": "4990de4b-f38a-43ab-b0c5-026179dc2564",
+    "name": "فني اللحام",
+    "slug": "welding-technician",
+    "category": "الحرف والمقاولات",
+    "short_bio": "لحام المعادن وتنفيذ الوصلات المعدنية.",
+    "name_en": "Welding Technician",
+    "icon_key": "wrench",
+    "sort_order": 98
+  },
+  {
+    "id": "584577ca-3320-409c-ba87-535b584af058",
+    "name": "فني التكييف والتبريد",
+    "slug": "hvac-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "تركيب وصيانة أجهزة التكييف والتبريد.",
+    "name_en": "Hvac Technician",
+    "icon_key": "wrench",
+    "sort_order": 99
+  },
+  {
+    "id": "808c066f-4ce1-4d71-ae45-d96d8f130782",
+    "name": "فني الأجهزة المنزلية",
+    "slug": "home-appliance-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "تشخيص وإصلاح الأجهزة المنزلية.",
+    "name_en": "Home Appliance Technician",
+    "icon_key": "wrench",
+    "sort_order": 100
+  },
+  {
+    "id": "41024943-6aa2-49ed-b658-7955b0c966c7",
+    "name": "الميكانيكي",
+    "slug": "mechanic",
+    "category": "صيانة السيارات",
+    "short_bio": "فحص وإصلاح المحركات والأنظمة الميكانيكية.",
+    "name_en": "Mechanic",
+    "icon_key": "user-round",
+    "sort_order": 101
+  },
+  {
+    "id": "fc96e216-54a9-4ce3-90f8-4900e405b38c",
+    "name": "كهربائي سيارات",
+    "slug": "auto-electrician",
+    "category": "صيانة السيارات",
+    "short_bio": "تشخيص وإصلاح الدوائر والأنظمة الكهربائية بالسيارات.",
+    "name_en": "Auto Electrician",
+    "icon_key": "user-round",
+    "sort_order": 102
+  },
+  {
+    "id": "0f7a4f96-fa52-485d-a428-b2ad8decc5ea",
+    "name": "فني إطارات",
+    "slug": "tire-technician",
+    "category": "صيانة السيارات",
+    "short_bio": "فحص وإصلاح وتغيير إطارات المركبات.",
+    "name_en": "Tire Technician",
+    "icon_key": "wrench",
+    "sort_order": 103
+  },
+  {
+    "id": "82686e45-b077-40fa-8a6d-555400ee4fee",
+    "name": "فني المصاعد",
+    "slug": "elevator-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "تركيب وصيانة وإصلاح المصاعد.",
+    "name_en": "Elevator Technician",
+    "icon_key": "wrench",
+    "sort_order": 104
+  },
+  {
+    "id": "facdb504-4877-4349-9286-e034bb0266e5",
+    "name": "عامل النظافة",
+    "slug": "cleaning-worker",
+    "category": "الخدمات",
+    "short_bio": "تنفيذ أعمال النظافة للمنازل والمنشآت.",
+    "name_en": "Cleaning Worker",
+    "icon_key": "hand-helping",
+    "sort_order": 105
+  },
+  {
+    "id": "67152cd7-f9a5-4d89-a901-e205f02082ba",
+    "name": "فرد الأمن",
+    "slug": "security-guard",
+    "category": "الخدمات",
+    "short_bio": "حراسة المنشآت وتنظيم الدخول ومتابعة السلامة.",
+    "name_en": "Security Guard",
+    "icon_key": "hand-helping",
+    "sort_order": 106
+  },
+  {
+    "id": "05591b62-b8b3-4401-988b-84d2bccad10d",
+    "name": "السائق",
+    "slug": "driver",
+    "category": "النقل والخدمات",
+    "short_bio": "قيادة المركبات ونقل الأشخاص أو البضائع.",
+    "name_en": "Driver",
+    "icon_key": "truck",
+    "sort_order": 107
+  },
+  {
+    "id": "6750e798-e5c3-4c71-a294-234dbe08983b",
+    "name": "مندوب التوصيل",
+    "slug": "delivery-agent",
+    "category": "النقل والخدمات",
+    "short_bio": "توصيل الطلبات والشحنات للعملاء.",
+    "name_en": "Delivery Agent",
+    "icon_key": "truck",
+    "sort_order": 108
+  },
+  {
+    "id": "0781c0f2-9930-42ce-8f4b-355b970d79ed",
+    "name": "الخياط",
+    "slug": "tailor",
+    "category": "الحرف والخدمات",
+    "short_bio": "تفصيل الملابس وإصلاحها وتعديلها.",
+    "name_en": "Tailor",
+    "icon_key": "wrench",
+    "sort_order": 109
+  },
+  {
+    "id": "7998e5aa-914f-48dc-b97e-4ebe08b0d36f",
+    "name": "الحلاق",
+    "slug": "barber",
+    "category": "الحرف والخدمات",
+    "short_bio": "قص الشعر والعناية بالمظهر.",
+    "name_en": "Barber",
+    "icon_key": "wrench",
+    "sort_order": 110
+  },
+  {
+    "id": "cd2adc23-5f69-426e-bc73-7a0179476e1e",
+    "name": "الخباز",
+    "slug": "baker",
+    "category": "الأغذية",
+    "short_bio": "إعداد وخَبز المخبوزات.",
+    "name_en": "Baker",
+    "icon_key": "utensils",
+    "sort_order": 111
+  },
+  {
+    "id": "80e25fe6-1b89-46b5-a88e-f4bd5486017f",
+    "name": "الجزار",
+    "slug": "butcher",
+    "category": "الأغذية",
+    "short_bio": "تجهيز وتقطيع وبيع اللحوم.",
+    "name_en": "Butcher",
+    "icon_key": "user-round",
+    "sort_order": 112
+  },
+  {
+    "id": "e76d6f2b-2e4d-4920-9065-f22ec7a35bf9",
+    "name": "تاجر إلكترونيات",
+    "slug": "electronics-trader",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال تاجر إلكترونيات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Electronics Trader",
+    "icon_key": "store",
+    "sort_order": 113
+  },
+  {
+    "id": "9c680700-3374-45cd-952d-488bf5ec12ab",
+    "name": "تاجر ملابس",
+    "slug": "clothing-trader",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال تاجر ملابس يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Clothing Trader",
+    "icon_key": "store",
+    "sort_order": 114
+  },
+  {
+    "id": "ccfbee31-12c1-470f-8610-b2b2496397a3",
+    "name": "تاجر مواد غذائية",
+    "slug": "food-trader",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال تاجر مواد غذائية يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Food Trader",
+    "icon_key": "store",
+    "sort_order": 115
+  },
+  {
+    "id": "af239bb4-97e4-4a0d-bb2c-f178946e80ff",
+    "name": "تاجر مواد بناء",
+    "slug": "building-materials-trader",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال تاجر مواد بناء يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Building Materials Trader",
+    "icon_key": "store",
+    "sort_order": 116
+  },
+  {
+    "id": "9f405f7e-f3a7-4faa-b87c-92e469653285",
+    "name": "تاجر سيارات",
+    "slug": "car-dealer",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال تاجر سيارات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Car Dealer",
+    "icon_key": "store",
+    "sort_order": 117
+  },
+  {
+    "id": "51c41759-e78f-4a29-a991-3a6f8ead87e8",
+    "name": "تاجر قطع غيار",
+    "slug": "spare-parts-trader",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال تاجر قطع غيار يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Spare Parts Trader",
+    "icon_key": "store",
+    "sort_order": 118
+  },
+  {
+    "id": "77d54799-4fe2-4966-860d-ec305284f55f",
+    "name": "تاجر أثاث",
+    "slug": "furniture-trader",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال تاجر أثاث يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Furniture Trader",
+    "icon_key": "store",
+    "sort_order": 119
+  },
+  {
+    "id": "b3cb1e8a-4b86-4aa6-a28c-9297912d51ac",
+    "name": "تاجر ذهب ومجوهرات",
+    "slug": "jewelry-trader",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال تاجر ذهب ومجوهرات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Jewelry Trader",
+    "icon_key": "store",
+    "sort_order": 120
+  },
+  {
+    "id": "ca370d2a-e3b8-4293-a7a0-bf49aa3844ac",
+    "name": "تاجر أدوات منزلية",
+    "slug": "household-goods-trader",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال تاجر أدوات منزلية يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Household Goods Trader",
+    "icon_key": "store",
+    "sort_order": 121
+  },
+  {
+    "id": "954c2f59-02d4-477a-9774-41e7d1224955",
+    "name": "وكيل تجاري",
+    "slug": "commercial-agent",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال وكيل تجاري يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Commercial Agent",
+    "icon_key": "store",
+    "sort_order": 122
+  },
+  {
+    "id": "dcc0a051-ad98-4bd3-a7be-09e0150658fc",
+    "name": "وسيط تجاري",
+    "slug": "trade-broker",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال وسيط تجاري يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Trade Broker",
+    "icon_key": "store",
+    "sort_order": 123
+  },
+  {
+    "id": "cee340d3-58d9-47e5-b3b5-4d1a1c067102",
+    "name": "سمسار عقارات",
+    "slug": "real-estate-broker",
+    "category": "العقارات",
+    "short_bio": "قالب شخصية متخصص في مجال سمسار عقارات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Real Estate Broker",
+    "icon_key": "user-round",
+    "sort_order": 124
+  },
+  {
+    "id": "efbc7212-0b8a-406b-b841-e6a307b8e307",
+    "name": "مسؤول مشتريات",
+    "slug": "purchasing-officer",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال مسؤول مشتريات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Purchasing Officer",
+    "icon_key": "store",
+    "sort_order": 125
+  },
+  {
+    "id": "54467a73-86a3-427a-9337-cb0648495d44",
+    "name": "مدير متجر",
+    "slug": "store-manager",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال مدير متجر يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Store Manager",
+    "icon_key": "store",
+    "sort_order": 126
+  },
+  {
+    "id": "59f2afc5-d477-410c-a964-41e32efe51d7",
+    "name": "مدير معرض",
+    "slug": "showroom-manager",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال مدير معرض يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Showroom Manager",
+    "icon_key": "store",
+    "sort_order": 127
+  },
+  {
+    "id": "409499fc-abf5-42d4-9c6f-bb297385e532",
+    "name": "أمين مخزن",
+    "slug": "warehouse-clerk",
+    "category": "التجارة واللوجستيات",
+    "short_bio": "قالب شخصية متخصص في مجال أمين مخزن يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Warehouse Clerk",
+    "icon_key": "store",
+    "sort_order": 128
+  },
+  {
+    "id": "bd95c5ae-f64d-49f7-b99d-0fa1e6dbc2c4",
+    "name": "مدير مخازن",
+    "slug": "warehouse-manager",
+    "category": "التجارة واللوجستيات",
+    "short_bio": "قالب شخصية متخصص في مجال مدير مخازن يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Warehouse Manager",
+    "icon_key": "store",
+    "sort_order": 129
+  },
+  {
+    "id": "830b4efa-9de1-4ec2-a6c6-92e58237bf1d",
+    "name": "مخلص جمركي",
+    "slug": "customs-broker",
+    "category": "التجارة واللوجستيات",
+    "short_bio": "قالب شخصية متخصص في مجال مخلص جمركي يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Customs Broker",
+    "icon_key": "store",
+    "sort_order": 130
+  },
+  {
+    "id": "943a608d-67c2-4331-8138-a01c5f726233",
+    "name": "مندوب مبيعات",
+    "slug": "sales-representative",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال مندوب مبيعات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Sales Representative",
+    "icon_key": "store",
+    "sort_order": 131
+  },
+  {
+    "id": "8c5f7c56-568b-4206-9547-affb348d8f87",
+    "name": "مندوب مشتريات",
+    "slug": "purchasing-agent",
+    "category": "التجارة",
+    "short_bio": "قالب شخصية متخصص في مجال مندوب مشتريات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Purchasing Agent",
+    "icon_key": "store",
+    "sort_order": 132
+  },
+  {
+    "id": "be638efd-ad3a-4e27-bec1-998834910e81",
+    "name": "عامل المحارة",
+    "slug": "plastering-worker",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال عامل المحارة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Plastering Worker",
+    "icon_key": "wrench",
+    "sort_order": 133
+  },
+  {
+    "id": "f5990d12-f091-46a2-86cb-0f9efcc7a8aa",
+    "name": "مبلط",
+    "slug": "floor-tiler",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال مبلط يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Floor Tiler",
+    "icon_key": "wrench",
+    "sort_order": 134
+  },
+  {
+    "id": "a189580c-8653-4865-bce1-09d39c05fa9e",
+    "name": "فني جبس بورد",
+    "slug": "drywall-technician",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال فني جبس بورد يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Drywall Technician",
+    "icon_key": "wrench",
+    "sort_order": 135
+  },
+  {
+    "id": "c77c48ab-975a-4129-8a88-078f50db6502",
+    "name": "فني عزل مائي وحراري",
+    "slug": "waterproofing-technician",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال فني عزل مائي وحراري يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Waterproofing Technician",
+    "icon_key": "wrench",
+    "sort_order": 136
+  },
+  {
+    "id": "73c9d1d1-889f-499a-a2f8-489a480933a6",
+    "name": "فني أسقف معلقة",
+    "slug": "suspended-ceiling-technician",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال فني أسقف معلقة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Suspended Ceiling Technician",
+    "icon_key": "wrench",
+    "sort_order": 137
+  },
+  {
+    "id": "1718b288-850c-44f2-a75a-4b56f6064866",
+    "name": "فني واجهات",
+    "slug": "facade-technician",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال فني واجهات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Facade Technician",
+    "icon_key": "wrench",
+    "sort_order": 138
+  },
+  {
+    "id": "83a9b1dc-eea7-4bf8-af91-834ab21f3fd7",
+    "name": "فني حجر ورخام",
+    "slug": "stone-marble-technician",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال فني حجر ورخام يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Stone Marble Technician",
+    "icon_key": "wrench",
+    "sort_order": 139
+  },
+  {
+    "id": "8f09ce61-470c-46c1-943d-e4c2c057d734",
+    "name": "عامل رخام",
+    "slug": "marble-worker",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال عامل رخام يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Marble Worker",
+    "icon_key": "wrench",
+    "sort_order": 140
+  },
+  {
+    "id": "036faae0-462e-4538-aa6c-586814078bbe",
+    "name": "عامل محاجر",
+    "slug": "quarry-worker",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال عامل محاجر يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Quarry Worker",
+    "icon_key": "wrench",
+    "sort_order": 141
+  },
+  {
+    "id": "08161bb6-e217-4297-8119-3863349e0077",
+    "name": "عامل هدم وإزالة",
+    "slug": "demolition-worker",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال عامل هدم وإزالة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Demolition Worker",
+    "icon_key": "wrench",
+    "sort_order": 142
+  },
+  {
+    "id": "2c5e7246-9c3a-4c69-bbcd-63643a7c3a0b",
+    "name": "مقاول بناء",
+    "slug": "building-contractor",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال مقاول بناء يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Building Contractor",
+    "icon_key": "wrench",
+    "sort_order": 143
+  },
+  {
+    "id": "0192ce51-2553-4d27-bd8e-dff231755f4f",
+    "name": "مقاول تشطيبات",
+    "slug": "finishing-contractor",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال مقاول تشطيبات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Finishing Contractor",
+    "icon_key": "wrench",
+    "sort_order": 144
+  },
+  {
+    "id": "b2b1f97a-07e5-4d97-9414-676cc3256b18",
+    "name": "مقاول سباكة",
+    "slug": "plumbing-contractor",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال مقاول سباكة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Plumbing Contractor",
+    "icon_key": "wrench",
+    "sort_order": 145
+  },
+  {
+    "id": "81b691ba-9528-4407-84a1-d4a2ef801357",
+    "name": "مقاول كهرباء",
+    "slug": "electrical-contractor",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال مقاول كهرباء يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Electrical Contractor",
+    "icon_key": "wrench",
+    "sort_order": 146
+  },
+  {
+    "id": "1495ee43-289d-4cdf-baf2-12cf44996b28",
+    "name": "فني تركيب مطابخ",
+    "slug": "kitchen-installer",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال فني تركيب مطابخ يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Kitchen Installer",
+    "icon_key": "wrench",
+    "sort_order": 147
+  },
+  {
+    "id": "85ebd167-6b1d-4030-a6f1-442f40748806",
+    "name": "فني تركيب أبواب",
+    "slug": "door-installer",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال فني تركيب أبواب يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Door Installer",
+    "icon_key": "wrench",
+    "sort_order": 148
+  },
+  {
+    "id": "d7f2aeac-18b0-479d-8c90-0caffce9fbbf",
+    "name": "فني أقفال ومفاتيح",
+    "slug": "locksmith",
+    "category": "الحرف والمقاولات",
+    "short_bio": "قالب شخصية متخصص في مجال فني أقفال ومفاتيح يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Locksmith",
+    "icon_key": "wrench",
+    "sort_order": 149
+  },
+  {
+    "id": "7715cdf8-f410-4b48-bcce-7b8713c48393",
+    "name": "فني ستائر",
+    "slug": "curtain-technician",
+    "category": "الحرف والخدمات",
+    "short_bio": "قالب شخصية متخصص في مجال فني ستائر يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Curtain Technician",
+    "icon_key": "wrench",
+    "sort_order": 150
+  },
+  {
+    "id": "028217bc-0610-45fb-9295-94b6fcf74198",
+    "name": "فني تنجيد",
+    "slug": "upholsterer",
+    "category": "الحرف والخدمات",
+    "short_bio": "قالب شخصية متخصص في مجال فني تنجيد يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Upholsterer",
+    "icon_key": "wrench",
+    "sort_order": 151
+  },
+  {
+    "id": "e86c2c52-9cf6-4285-9215-cbd20d3477aa",
+    "name": "فني صيانة مبانٍ",
+    "slug": "building-maintenance-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني صيانة مبانٍ يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Building Maintenance Technician",
+    "icon_key": "wrench",
+    "sort_order": 152
+  },
+  {
+    "id": "a24d4956-8542-474c-877d-9c23cb9716df",
+    "name": "فني شبكات وكابلات",
+    "slug": "cabling-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني شبكات وكابلات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Cabling Technician",
+    "icon_key": "wrench",
+    "sort_order": 153
+  },
+  {
+    "id": "8cf5fdf2-b721-4570-a4ad-a1de510e36cc",
+    "name": "فني كاميرات مراقبة",
+    "slug": "cctv-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني كاميرات مراقبة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Cctv Technician",
+    "icon_key": "wrench",
+    "sort_order": 154
+  },
+  {
+    "id": "f1ada5c8-7d3e-4f1a-b2df-6545d6391535",
+    "name": "فني إنذار وحريق",
+    "slug": "fire-alarm-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني إنذار وحريق يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Fire Alarm Technician",
+    "icon_key": "wrench",
+    "sort_order": 155
+  },
+  {
+    "id": "0201caeb-8da3-421a-9adf-37fddbce9988",
+    "name": "فني طاقة شمسية",
+    "slug": "solar-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني طاقة شمسية يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Solar Technician",
+    "icon_key": "wrench",
+    "sort_order": 156
+  },
+  {
+    "id": "ba5fe755-59f7-42f0-9f0d-97b807c79d37",
+    "name": "فني مولدات كهربائية",
+    "slug": "generator-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني مولدات كهربائية يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Generator Technician",
+    "icon_key": "wrench",
+    "sort_order": 157
+  },
+  {
+    "id": "71f505f6-dfad-4b36-aac7-d5ef395529cb",
+    "name": "فني إلكترونيات",
+    "slug": "electronics-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني إلكترونيات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Electronics Technician",
+    "icon_key": "wrench",
+    "sort_order": 158
+  },
+  {
+    "id": "2e0bad53-f922-4a4c-bfc1-3d97f879b91f",
+    "name": "فني هواتف محمولة",
+    "slug": "mobile-phone-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني هواتف محمولة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Mobile Phone Technician",
+    "icon_key": "wrench",
+    "sort_order": 159
+  },
+  {
+    "id": "68b74a98-8b70-4d73-889a-3d1e742cefe1",
+    "name": "فني حاسوب",
+    "slug": "computer-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني حاسوب يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Computer Technician",
+    "icon_key": "wrench",
+    "sort_order": 160
+  },
+  {
+    "id": "66ee27b3-dfc7-4c2b-901e-1fb1d5afd185",
+    "name": "فني طابعات",
+    "slug": "printer-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني طابعات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Printer Technician",
+    "icon_key": "wrench",
+    "sort_order": 161
+  },
+  {
+    "id": "9aff8140-1764-4c42-a8e6-fb89deba02a9",
+    "name": "فني معدات صناعية",
+    "slug": "industrial-equipment-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني معدات صناعية يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Industrial Equipment Technician",
+    "icon_key": "wrench",
+    "sort_order": 162
+  },
+  {
+    "id": "cf46740a-0a02-450d-8167-109c03fd05d3",
+    "name": "فني ماكينات",
+    "slug": "machinery-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني ماكينات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Machinery Technician",
+    "icon_key": "wrench",
+    "sort_order": 163
+  },
+  {
+    "id": "06b4d208-27fd-4963-a3cc-e7a74b3562a3",
+    "name": "فني تشغيل CNC",
+    "slug": "cnc-operator",
+    "category": "الصناعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال فني تشغيل CNC يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Cnc Operator",
+    "icon_key": "wrench",
+    "sort_order": 164
+  },
+  {
+    "id": "6350adb1-7dfd-4175-96f2-0c3133a06e44",
+    "name": "فني إنتاج",
+    "slug": "production-technician",
+    "category": "الصناعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال فني إنتاج يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Production Technician",
+    "icon_key": "wrench",
+    "sort_order": 165
+  },
+  {
+    "id": "e7c4c25b-fc7d-466f-8a8c-d2bc3062063d",
+    "name": "مراقب جودة",
+    "slug": "quality-inspector",
+    "category": "الصناعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال مراقب جودة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Quality Inspector",
+    "icon_key": "user-round",
+    "sort_order": 166
+  },
+  {
+    "id": "f23e381b-1184-4dc4-9e08-e6bb7ee53af8",
+    "name": "عامل مصنع",
+    "slug": "factory-worker",
+    "category": "الصناعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال عامل مصنع يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Factory Worker",
+    "icon_key": "user-round",
+    "sort_order": 167
+  },
+  {
+    "id": "64300a68-6ed4-49ab-a944-f836ccd80894",
+    "name": "عامل تعبئة وتغليف",
+    "slug": "packaging-worker",
+    "category": "الصناعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال عامل تعبئة وتغليف يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Packaging Worker",
+    "icon_key": "user-round",
+    "sort_order": 168
+  },
+  {
+    "id": "130198ce-94f1-4041-9b90-1d53f20875bb",
+    "name": "فني صيانة سفن",
+    "slug": "marine-maintenance-technician",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال فني صيانة سفن يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Marine Maintenance Technician",
+    "icon_key": "wrench",
+    "sort_order": 169
+  },
+  {
+    "id": "144b5032-4f6e-402b-947c-ea31b1c7108e",
+    "name": "ميكانيكي معدات ثقيلة",
+    "slug": "heavy-equipment-mechanic",
+    "category": "الصيانة الفنية",
+    "short_bio": "قالب شخصية متخصص في مجال ميكانيكي معدات ثقيلة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Heavy Equipment Mechanic",
+    "icon_key": "wrench",
+    "sort_order": 170
+  },
+  {
+    "id": "780593e2-4d9d-46a8-9e44-36701ffb7a49",
+    "name": "مشغل معدات ثقيلة",
+    "slug": "heavy-equipment-operator",
+    "category": "النقل والإنشاء",
+    "short_bio": "قالب شخصية متخصص في مجال مشغل معدات ثقيلة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Heavy Equipment Operator",
+    "icon_key": "truck",
+    "sort_order": 171
+  },
+  {
+    "id": "7af7c65d-4810-46eb-8834-a61ae0ee7638",
+    "name": "سائق شاحنة",
+    "slug": "truck-driver",
+    "category": "النقل والخدمات",
+    "short_bio": "قالب شخصية متخصص في مجال سائق شاحنة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Truck Driver",
+    "icon_key": "truck",
+    "sort_order": 172
+  },
+  {
+    "id": "c9fd2539-3721-40fc-aaa2-6fe143ba3429",
+    "name": "سائق حافلة",
+    "slug": "bus-driver",
+    "category": "النقل والخدمات",
+    "short_bio": "قالب شخصية متخصص في مجال سائق حافلة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Bus Driver",
+    "icon_key": "truck",
+    "sort_order": 173
+  },
+  {
+    "id": "baa54804-aa51-4d78-ad86-acc4aaefdc5f",
+    "name": "سائق رافعة شوكية",
+    "slug": "forklift-driver",
+    "category": "النقل والخدمات",
+    "short_bio": "قالب شخصية متخصص في مجال سائق رافعة شوكية يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Forklift Driver",
+    "icon_key": "truck",
+    "sort_order": 174
+  },
+  {
+    "id": "9416c142-79d4-4d49-9198-2cd5805a392f",
+    "name": "عامل شحن وتفريغ",
+    "slug": "loading-unloading-worker",
+    "category": "النقل والخدمات",
+    "short_bio": "قالب شخصية متخصص في مجال عامل شحن وتفريغ يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Loading Unloading Worker",
+    "icon_key": "truck",
+    "sort_order": 175
+  },
+  {
+    "id": "64e13a36-acfe-4978-8467-71fcafa571ce",
+    "name": "عامل توصيل طلبات",
+    "slug": "courier",
+    "category": "النقل والخدمات",
+    "short_bio": "قالب شخصية متخصص في مجال عامل توصيل طلبات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Courier",
+    "icon_key": "truck",
+    "sort_order": 176
+  },
+  {
+    "id": "9486725b-f043-4e1b-8633-30371020595e",
+    "name": "مزارع دواجن",
+    "slug": "poultry-farmer",
+    "category": "الزراعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال مزارع دواجن يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Poultry Farmer",
+    "icon_key": "sprout",
+    "sort_order": 177
+  },
+  {
+    "id": "d7d47e0a-df75-490a-acb4-3cdad20dced9",
+    "name": "مربي ماشية",
+    "slug": "livestock-breeder",
+    "category": "الزراعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال مربي ماشية يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Livestock Breeder",
+    "icon_key": "sprout",
+    "sort_order": 178
+  },
+  {
+    "id": "951019d6-cb8e-4068-b98e-90c271b2b663",
+    "name": "مربي نحل",
+    "slug": "beekeeper",
+    "category": "الزراعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال مربي نحل يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Beekeeper",
+    "icon_key": "sprout",
+    "sort_order": 179
+  },
+  {
+    "id": "3f3f6984-9273-4a96-80b9-97c2611e237e",
+    "name": "صياد أسماك",
+    "slug": "fisherman",
+    "category": "الزراعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال صياد أسماك يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Fisherman",
+    "icon_key": "sprout",
+    "sort_order": 180
+  },
+  {
+    "id": "9b2961f9-4344-484e-a39d-43267bcb54fb",
+    "name": "عامل مشتل",
+    "slug": "nursery-worker",
+    "category": "الزراعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال عامل مشتل يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Nursery Worker",
+    "icon_key": "sprout",
+    "sort_order": 181
+  },
+  {
+    "id": "6c1eb97f-1dfa-495d-8463-9ce464992090",
+    "name": "فني ري",
+    "slug": "irrigation-technician",
+    "category": "الزراعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال فني ري يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Irrigation Technician",
+    "icon_key": "wrench",
+    "sort_order": 182
+  },
+  {
+    "id": "93d03f43-a3d1-46a4-8cf2-8c37287df0d7",
+    "name": "مهندس زراعي",
+    "slug": "agricultural-engineer",
+    "category": "الزراعة والإنتاج",
+    "short_bio": "قالب شخصية متخصص في مجال مهندس زراعي يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Agricultural Engineer",
+    "icon_key": "drafting-compass",
+    "sort_order": 183
+  },
+  {
+    "id": "c229ef15-e1d7-4360-a9c5-120b7fb6a0fc",
+    "name": "طبيب أسنان بيطري",
+    "slug": "veterinary-dentist",
+    "category": "الصحة والطب",
+    "short_bio": "قالب شخصية متخصص في مجال طبيب أسنان بيطري يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Veterinary Dentist",
+    "icon_key": "heart-pulse",
+    "sort_order": 184
+  },
+  {
+    "id": "98063cd4-8870-4757-beb7-66676e1ef2da",
+    "name": "فني مختبر",
+    "slug": "laboratory-technician",
+    "category": "الصحة والطب",
+    "short_bio": "قالب شخصية متخصص في مجال فني مختبر يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Laboratory Technician",
+    "icon_key": "heart-pulse",
+    "sort_order": 185
+  },
+  {
+    "id": "27f9a80a-92e1-4c82-8458-8192d10d95c2",
+    "name": "فني أشعة",
+    "slug": "radiology-technician",
+    "category": "الصحة والطب",
+    "short_bio": "قالب شخصية متخصص في مجال فني أشعة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Radiology Technician",
+    "icon_key": "heart-pulse",
+    "sort_order": 186
+  },
+  {
+    "id": "23982eba-19a3-4d57-b0e2-6b7f0bae9c39",
+    "name": "ممرض",
+    "slug": "nurse",
+    "category": "الصحة والطب",
+    "short_bio": "قالب شخصية متخصص في مجال ممرض يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Nurse",
+    "icon_key": "heart-pulse",
+    "sort_order": 187
+  },
+  {
+    "id": "afec87e7-9b2b-41ca-97b1-58e829bc1940",
+    "name": "مسعف",
+    "slug": "paramedic",
+    "category": "الصحة والطب",
+    "short_bio": "قالب شخصية متخصص في مجال مسعف يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Paramedic",
+    "icon_key": "heart-pulse",
+    "sort_order": 188
+  },
+  {
+    "id": "dd49a33c-732e-4055-ac96-8f2d4d3f16a2",
+    "name": "أخصائي بصريات",
+    "slug": "optometrist",
+    "category": "الصحة والطب",
+    "short_bio": "قالب شخصية متخصص في مجال أخصائي بصريات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Optometrist",
+    "icon_key": "heart-pulse",
+    "sort_order": 189
+  },
+  {
+    "id": "96ab9b8b-b52a-4d9f-b561-9914136cf308",
+    "name": "فني نظارات",
+    "slug": "optician",
+    "category": "الصحة والطب",
+    "short_bio": "قالب شخصية متخصص في مجال فني نظارات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Optician",
+    "icon_key": "heart-pulse",
+    "sort_order": 190
+  },
+  {
+    "id": "ada055ae-32d8-475c-ae42-4e710f9dcf3c",
+    "name": "مساعد صيدلي",
+    "slug": "pharmacy-assistant",
+    "category": "الصحة والطب",
+    "short_bio": "قالب شخصية متخصص في مجال مساعد صيدلي يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Pharmacy Assistant",
+    "icon_key": "heart-pulse",
+    "sort_order": 191
+  },
+  {
+    "id": "56f12b13-56ba-4068-bef8-e68668d478dc",
+    "name": "مدير مطعم",
+    "slug": "restaurant-manager",
+    "category": "الطعام والضيافة",
+    "short_bio": "قالب شخصية متخصص في مجال مدير مطعم يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Restaurant Manager",
+    "icon_key": "utensils",
+    "sort_order": 192
+  },
+  {
+    "id": "77da54c0-b55c-4d1a-a196-64b8c89dba8b",
+    "name": "نادل",
+    "slug": "waiter",
+    "category": "الطعام والضيافة",
+    "short_bio": "قالب شخصية متخصص في مجال نادل يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Waiter",
+    "icon_key": "utensils",
+    "sort_order": 193
+  },
+  {
+    "id": "f5bd805c-615f-4795-ae2f-0c9480fe6124",
+    "name": "باريستا",
+    "slug": "barista",
+    "category": "الطعام والضيافة",
+    "short_bio": "قالب شخصية متخصص في مجال باريستا يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Barista",
+    "icon_key": "utensils",
+    "sort_order": 194
+  },
+  {
+    "id": "0f77094f-7deb-44b5-8fdc-372cb3f9ac48",
+    "name": "حلواني",
+    "slug": "pastry-chef",
+    "category": "الطعام والضيافة",
+    "short_bio": "قالب شخصية متخصص في مجال حلواني يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Pastry Chef",
+    "icon_key": "utensils",
+    "sort_order": 195
+  },
+  {
+    "id": "82d17f3c-a4eb-4fea-b66a-2177a28a71b4",
+    "name": "طباخ",
+    "slug": "cook",
+    "category": "الطعام والضيافة",
+    "short_bio": "قالب شخصية متخصص في مجال طباخ يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Cook",
+    "icon_key": "utensils",
+    "sort_order": 196
+  },
+  {
+    "id": "e535a97f-6045-439e-b84b-c3c17becf9fe",
+    "name": "مراقب أغذية",
+    "slug": "food-inspector",
+    "category": "الطعام والضيافة",
+    "short_bio": "قالب شخصية متخصص في مجال مراقب أغذية يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Food Inspector",
+    "icon_key": "utensils",
+    "sort_order": 197
+  },
+  {
+    "id": "fa883a15-c212-4097-b5d9-905f38cd7f4f",
+    "name": "عامل مغسلة",
+    "slug": "laundry-worker",
+    "category": "الخدمات",
+    "short_bio": "قالب شخصية متخصص في مجال عامل مغسلة يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Laundry Worker",
+    "icon_key": "hand-helping",
+    "sort_order": 198
+  },
+  {
+    "id": "e643eed4-4338-4730-9e50-26b01054402e",
+    "name": "عامل مكافحة آفات",
+    "slug": "pest-control-technician",
+    "category": "الخدمات",
+    "short_bio": "قالب شخصية متخصص في مجال عامل مكافحة آفات يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Pest Control Technician",
+    "icon_key": "hand-helping",
+    "sort_order": 199
+  },
+  {
+    "id": "ef195466-87d4-4eb2-9be7-70f751900df5",
+    "name": "منسق حدائق",
+    "slug": "landscape-gardener",
+    "category": "الخدمات",
+    "short_bio": "قالب شخصية متخصص في مجال منسق حدائق يقدم معلومات وخدمات مرتبطة بالمهنة.",
+    "name_en": "Landscape Gardener",
+    "icon_key": "hand-helping",
+    "sort_order": 200
+  }
+]
